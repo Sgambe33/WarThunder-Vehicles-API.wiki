@@ -1,4 +1,4 @@
-The API also provides access to localization string to better display vehicles/weapons names. Those files can be directly downloaded from this repo or accessed by and API request. All game languages are supported. 
+The API also provides access to localization string to better display vehicles/weapons names. Those files can be directly downloaded from [this repo](https://github.com/Sgambe33/WarThunder-Vehicles-API/tree/main/assets/locales) or accessed by and API request. All game languages are supported. 
 
 # Vehicles localization
 
@@ -35,7 +35,7 @@ Presets identifiers returned by this API DO NOT have a localization string. To g
 
 # Unreadable chars?
 
-You may have noticed that some symbols/chars are unreadable or non standard chars. This is because those chars are actually special symbols that represent things like captured vehicles or in-game icons. To be able to display those, you will need to use the same font that WT uses, it can be found in the same folder of the localization files under the name `wt_symbols.ttf`.
+You may have noticed that some symbols/chars are unreadable or non standard chars. This is because those chars are actually special symbols that represent things like captured vehicles or in-game icons. To be able to display those, you will need to use the same font that WT uses, it can be found in the same folder of the [localization files](https://github.com/Sgambe33/WarThunder-Vehicles-API/tree/main/assets/locales) under the name `wt_symbols.ttf`.
 
 *Example*:
 
