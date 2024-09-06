@@ -1,4 +1,4 @@
-The API also provides access to localization string to better display vehicles/weapons names. Those files can be directly downloaded from [this repo](https://github.com/Sgambe33/WarThunder-Vehicles-API/tree/main/assets/locales) or accessed by and API request. All game languages are supported. 
+The API also provides access to localization string to better display vehicles/weapons names. Those files can be directly downloaded from [this repo](https://github.com/Sgambe33/WarThunder-Vehicles-API/tree/main/assets/locales) or accessed by an API request. All game languages are supported. 
 
 # Vehicles localization
 
@@ -27,7 +27,55 @@ Modifications'strings are instead in the `modifications` section and again separ
 
 # Weaponry localization
 
-*Work in progress*
+Since 3.1.0 weaponry localization is available.
+
+### Weapons
+
+Every weapon has a name obviously. Just use their `name` field to retrieve their localized name.
+
+*Example*:
+
+```json
+"20mm_shvak_naval_user_cannon": "20 mm ShVAK cannon",
+"uk_264gal_drop_tank_1": "Drop tank (264 gal.)",
+"jp_navy_rocket_type5_number1_13kg": "Type 5 No.1 Mod.9 rockets",
+```
+
+### Ammos
+plan
+Can be found in the `ammos` JSON field. It refers to the field `name` in each ammo object. For those ammos that have no name (ie. planes ammos) refer to their `type` field.
+
+*Example*:
+
+```json
+"356mm_class_b_mk11_he": "14 inch Mk.11 HE",
+"120mm_45_3rd_yt_he": "4,7-inch HE",
+"57mm_shot_mk5t_hv": "Shot Mk.5 HV"
+```
+
+### Ammo types
+
+Can be found in the `ammo_types` JSON field. This field refers to the field that can be found in each ammo object under `type`. Short version present.
+
+*Example*:
+
+```json
+"sapbc_flat_nose_tank": "Semi-armor-piercing flat-nosed ballistic capped shell",
+"sapbc_flat_nose_tank_short": "SAPBC"
+```
+
+
+### Explosives
+
+Can be found in the `explosives` JSON field. No short or description present.
+
+*Example*:
+
+```json
+"aerea_64057": "Aerea 64057",
+"ocfol": "OKFOL",
+"amatol_tnt": "Amatol and TNT"
+```
 
 # Presets localization 
 
